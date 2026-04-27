@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #FBF8F3;
+    color: #2C2A29;
+    line-height: 1.4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.header {
+    padding: 24px 0;
+    background: #FBF8F3;
+    border-bottom: 1px solid #EADBC6;
+    position: sticky;
+    top: 0;
+    background: rgba(251, 248, 243, 0.94);
+    backdrop-filter: blur(4px);
+    z-index: 10;
+}
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+.nav {
+    display: flex;
+    gap: 28px;
+}
+.nav a {
+    text-decoration: none;
+    color: #2C2A29;
+    font-weight: 500;
+}
+.nav a:hover {
+    color: #B87354;
+}
+.btn-small {
+    background: #B87354;
+    color: white;
+    padding: 8px 22px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+.btn-small:hover {
+    background: #9E5E42;
+}
+
+.hero {
+    padding: 70px 0 50px;
+}
+.hero-grid {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.hero-text {
+    flex: 1;
+    min-width: 260px;
+}
+.hero-label {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #B87354;
+    margin-bottom: 16px;
+}
+.hero h1 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 18px;
+    color: #5A5A5A;
+    margin-bottom: 28px;
+}
+.btn-main {
+    background: #B87354;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn-main:hover {
+    background: #9E5E42;
+}
+.privacy {
+    margin-top: 16px;
+    font-size: 13px;
+    color: #AAA5A0;
+}
+.hero-photo {
+    flex: 1;
+    background: #EADBC6;
+    border-radius: 38px;
+    height: 360px;
+    background-image: url('фото/1.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.about {
+    padding: 70px 0;
+    background: #FFFFFFE6;
+}
+.about-grid {
+    display: flex;
+    gap: 48px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.about-text {
+    flex: 1;
+}
+.about-text h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+.exp-badge {
+    background: #F1E8DE;
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+.about-list {
+    margin-top: 24px;
+    list-style: none;
+}
+.about-list li {
+    margin-bottom: 12px;
+}
+.about-photo {
+    flex: 1;
+    background: #DCCFBF;
+    border-radius: 38px;
+    height: 300px;
+    background-image: url('https://placehold.co/500x380/DCCFBF/B87354?text=Анна+на+консультации');
+    background-size: cover;
+}
+
+.methods {
+    padding: 70px 0;
+    background: #FBF8F3;
+}
+.section-title-light {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 56px;
+    font-weight: 600;
+}
+.methods-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    justify-content: center;
+}
+.method-card {
+    background: white;
+    padding: 32px 24px;
+    border-radius: 32px;
+    flex: 1;
+    min-width: 240px;
+    text-align: center;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.02);
+    border: 1px solid #EFE5DA;
+}
+.method-num {
+    font-size: 40px;
+    font-weight: 700;
+    color: #C08A6B;
+    margin-bottom: 20px;
+}
+.method-card h3 {
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.faq {
+    padding: 50px 0 80px;
+    background: white;
+}
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.faq-item {
+    border-bottom: 1px solid #EADBC6;
+    padding: 20px 0;
+}
+.faq-question {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.faq-answer {
+    color: #6B655E;
+    font-size: 16px;
+}
+
+.contact {
+    padding: 60px 0 80px;
+    background: #EFE5DA;
+}
+.contact-box {
+    max-width: 720px;
+    margin: 0 auto;
+    background: white;
+    padding: 48px 36px;
+    border-radius: 48px;
+    text-align: center;
+}
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin: 28px 0 32px;
+}
+.contact-phone, .contact-email {
+    font-weight: 600;
+    text-decoration: none;
+    color: #B87354;
+    font-size: 18px;
+}
+.simple-form {
+    max-width: 380px;
+    margin: 0 auto;
+}
+.simple-form input {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border-radius: 60px;
+    border: 1px solid #DDD2C5;
+    background: white;
+}
+.btn-dark {
+    background: #2C2A29;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 60px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.tiny {
+    font-size: 12px;
+    color: #AAA5A0;
+    margin-top: 14px;
+}
+
+.footer {
+    background: #2C2A29;
+    color: #CBC3BA;
+    padding: 36px 0;
+    text-align: center;
+}
+.footer-text p {
+    margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 36px; }
+    .header-flex { flex-direction: column; }
+    .contact-box { padding: 32px 20px; }
+    .methods-grid { flex-direction: column; }
+}

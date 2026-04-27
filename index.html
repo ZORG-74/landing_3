@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Анна Воронцова — психолог, онлайн-терапия</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-flex">
+        <div class="logo">Анна Воронцова</div>
+        <nav class="nav">
+            <a href="#about">Обо мне</a>
+            <a href="#methods">Методы</a>
+            <a href="#faq">Вопросы</a>
+        </nav>
+        <a href="#contact" class="btn-small">Записаться</a>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="hero-label">Психолог, гештальт-терапевт</div>
+                <h1>Не справляетесь с тревогой?</h1>
+                <p>Помогаю найти опору, наладить отношения и вернуть вкус к жизни. Онлайн по всему миру.</p>
+                <button class="btn-main" id="heroBtn">Бесплатная 15-минутная сессия</button>
+                <div class="privacy">*без обязательств, просто знакомство</div>
+            </div>
+            <div class="hero-photo"></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>Анна Воронцова</h2>
+                <div class="exp-badge">Опыт 8 лет · 200+ клиентов</div>
+                <p>Я работаю в подходе, который опирается на ваши чувства и телесные ощущения. Не даю готовых советов — помогаю найти ваши собственные ответы.</p>
+                <ul class="about-list">
+                    <li>✅ Диплом МГУ, повышение квалификации в ГИПП</li>
+                    <li>✅ Работаю с выгоранием, паническими атаками, потерей себя</li>
+                    <li>✅ Конфиденциально и без оценок</li>
+                </ul>
+            </div>
+            <div class="about-photo"></div>
+        </div>
+    </section>
+
+    <section class="methods" id="methods">
+        <div class="container">
+            <h2 class="section-title-light">Как я работаю</h2>
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-num">01</div>
+                    <h3>Диалог и внимание</h3>
+                    <p>Без жёстких структур, я слушаю и помогаю вам услышать себя.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-num">02</div>
+                    <h3>Телесные практики</h3>
+                    <p>Не обязательно лежать на кушетке. Иногда работаем через дыхание или движение.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-num">03</div>
+                    <h3>Экологичный подход</h3>
+                    <p>Никакого давления. Запросы решаем в вашем темпе.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title-light">Частые вопросы</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">❓ Подходит ли онлайн-терапия?</div>
+                    <div class="faq-answer">Да, большинство моих клиентов работают онлайн. Нужен только стабильный интернет и тихое место.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">❓ Сколько длится одна сессия?</div>
+                    <div class="faq-answer">50 минут. После знакомства мы договариваемся о регулярности.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">❓ А если не подойду как специалист?</div>
+                    <div class="faq-answer">После бесплатной 15-минутной встречи вы поймёте, комфортно ли вам. Если нет — я помогу подобрать другого терапевта.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container contact-box">
+            <h2>Записаться на знакомство</h2>
+            <p>Напишите или позвоните — я отвечу в течение 3 часов</p>
+            <div class="contact-links">
+                <a href="tel:+79991234567" class="contact-phone">📞 +7 (999) 123-45-67</a>
+                <a href="mailto:anna@psychology.ru" class="contact-email">✉️ anna@psychology.ru</a>
+            </div>
+            <div class="simple-form">
+                <form id="callbackPsycho">
+                    <input type="text" id="psychoName" placeholder="Ваше имя" required>
+                    <input type="tel" id="psychoPhone" placeholder="Телефон или Telegram" required>
+                    <button type="submit" class="btn-dark">Отправить заявку</button>
+                    <div class="tiny">*Никому не передаю данные</div>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-text">
+        <p>© Анна Воронцова — психолог, онлайн-терапия</p>
+        <p>ИП Воронцова А.В.</p>
+    </div>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
